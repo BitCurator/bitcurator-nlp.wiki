@@ -22,7 +22,7 @@ Once available file systems are exposed using dfVFS, text is extracted from cand
 
 Extracted text is cleaned and processed using [pyLDAvis](https://github.com/bmabey/pyLDAvis) - a Python fork of the LDAVis tool described in [(Sievert and Shirley, 2014)](https://nlp.stanford.edu/events/illvi2014/papers/sievert-illvi2014.pdf) - to produce visualizations of topic models created from English language terms.
 
-[[File:Bc-nlp-gentm-v1.png|350px|left]]
+![BitCurator NLP Gentm](https://github.com/BitCurator/bitcurator-nlp/blob/master/resources/Bc-nlp-gentm-v1.png)
 
 ## Licenses
 
