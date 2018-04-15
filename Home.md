@@ -4,11 +4,11 @@ The BitCurator NLP project is developing software for collecting institutions to
 
 Born digital collections often include a wide range of complex file formats (for example, Office documents, PDF files, email, and audiovisual materials) from which text may be extracted directly or by automated transcription. Text extraction from arbitrary collections of files is itself a non-trivial task; solving this problem is not a focus of the project. BitCurator NLP projects use existing software platforms including: 
 
-[textract](https://github.com/deanmalmgren/textract)
-[textacy](https://github.com/chartbeat-labs/textacy)
-[spaCy](https://spacy.io)
-[scikit-learn](//scikit-learn.org/stable/)
-[TextBlob](https://textblob.readthedocs.io/en/dev/)
+  [textract](https://github.com/deanmalmgren/textract)
+  [textacy](https://github.com/chartbeat-labs/textacy)
+  [spaCy](https://spacy.io)
+  [scikit-learn](//scikit-learn.org/stable/)
+  [TextBlob](https://textblob.readthedocs.io/en/dev/)
 
 to perform text extraction from heterogeneous collections of file and execute NLP tasks such as entity and entity relationship identification, topic modeling (and topic model visualization), and document summarization. The software will allow users to to perform text extraction from heterogeneous collections of file and execute NLP tasks such as entity and entity relationship identification, topic modeling (and topic model visualization), and document summarization. The software will allow users to pick candidate files from a collection and create human- and machine-readable reports (PDF or text, and JSON, respectively) that meaningfully characterize the contents of those files based on raw (unannotated) text that they contain.
 
